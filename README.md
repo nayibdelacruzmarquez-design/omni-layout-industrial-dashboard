@@ -27,3 +27,14 @@ Los componentes documentales y demostrativos requeridos por la metodología ABP 
    
 2. **Video de Demostración Crítica (60 segundos):** * Archivo: `evidencias/demostracion_P8_M3.mp4`
    * Descripción: Registro audiovisual en alta definición que valida el correcto arranque del entorno gráfico, la interactividad de los componentes de navegación y la resiliencia elástica de los contenedores anidados en fase de redimensionamiento dinámico.
+
+## Ejecución
+1. Instalar dependencias
+```bash
+pip install -r requirements.txt
+```
+
+2. Lanzar aplicación
+```bash
+python main.py
+```
